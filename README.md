@@ -13,4 +13,8 @@ Five blocks look up at you from the first board. Only three will fit in the 4×4
 
 The site saves each board separately in your browser. Come back on the same device and browser to continue, or use **Select level** to replay an unlocked puzzle. The site also includes an animated cutting tutorial, illustrated walkthroughs, and a leaderboard.
 
-Puzzle Block Torture is an independent fan site for *Block Puzzle*, created by Hyeomgyu.
+## Original game and creator
+
+[Hyeomgyu (혐규)](https://github.com/aaffffffffff123-lang) created *Block Puzzle* (블록 퍼즐). You can [play the original game on GitHub Pages](https://aaffffffffff123-lang.github.io/block-puzzle/) or [visit Hyeomgyu’s original repository](https://github.com/aaffffffffff123-lang/block-puzzle).
+
+We run Puzzle Block Torture as an independent fan site. We added level selection, separate saves for each board, and illustrated guides to help players revisit puzzles and get past tricky cuts.
